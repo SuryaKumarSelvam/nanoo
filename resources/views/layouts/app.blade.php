@@ -156,13 +156,13 @@
                     <div class="footer-item-1">
                         <h4 class="mb-4 text-white">Get In Touch</h4>
                         <p class="text-secondary line-h">
-                            Address: <span class="text-white">Jakarta</span>
+                            Address: <span class="text-white">Surya</span>
                         </p>
                         <p class="text-secondary line-h">
-                            Email: <span class="text-white">theun@gmail.com</span>
+                            Email: <span class="text-white">surya@gmail.com</span>
                         </p>
                         <p class="text-secondary line-h">
-                            Phone: <span class="text-white">+62</span>
+                            Phone: <span class="text-white">+91123456789</span>
                         </p>
                         <div class="d-flex line-h">
                             <a class="btn btn-light me-2 btn-md-square rounded-circle" href="#"><i
@@ -289,15 +289,15 @@
             <div class="row">
                 <div class="col-md-6 text-center text-md-start mb-3 mb-md-0">
                     <span class="text-light"><a href="#"><i
-                                class="fas fa-copyright text-light me-2"></i>Theun</a>, All right reserved.</span>
+                                class="fas fa-copyright text-light me-2"></i>News Center</a>, All right reserved.</span>
                 </div>
                 <div class="col-md-6 my-auto text-center text-md-end text-white">
                     <!--/*** This template is free as long as you keep the below author’s credit link/attribution link/backlink. ***/-->
                     <!--/*** If you'd like to use the template without the below author’s credit link/attribution link/backlink, ***/-->
                     <!--/*** you can purchase the Credit Removal License from "https://htmlcodex.com/credit-removal". ***/-->
                     Designed By
-                    <a class="border-bottom" href="https://htmlcodex.com">HTML Codex</a>
-                    Distributed By <a href="https://themewagon.com">ThemeWagon</a>
+                    <a class="border-bottom" href="#">News Center</a>
+                    Distributed By <a href="#">News Center</a>
                 </div>
             </div>
         </div>
